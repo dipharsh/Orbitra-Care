@@ -36,7 +36,7 @@ Ensure you have [Node.js](https://nodejs.org/) (v18+) and npm/yarn/pnpm/bun inst
 
 2. Install dependencies:
    ```bash
-   npm run dev
+   npm install
    ```
 
 3. Run the development server:
